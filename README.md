@@ -11,6 +11,7 @@ O Antes de Vencer ajuda quem guarda alimentos em vários lugares da casa e perde
 - Cadastrar um alimento informando uma data real no formato DD/MM/AAAA.
 - Abrir os detalhes de um item, editar o cadastro ou confirmar sua exclusão.
 - Conservar os registros no dispositivo entre sessões. Depois que o app carrega, cadastro, consulta, edição e exclusão funcionam sem internet.
+- Buscar alimentos pelo nome.
 
 # Tecnologias e estrutura
 
